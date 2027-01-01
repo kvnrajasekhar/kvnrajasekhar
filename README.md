@@ -17,19 +17,20 @@
  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1100">
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKg49pyqSutIG6xDHG-3Vi76Tqu-N280YATw&s" min-width="100px" max-width="150px" width="300px" align="right" >
 <p aliign ="justify" width="100px">
-Hi there, I'm K.V.N. Rajasekhar 👋
+Hi there, I'm **Kanagala Venkata Naga Rajasekhar** (`vnrajasekhar`) 👋
 
-I am a **Software Engineer** specializing in distributed backend systems, event-driven architectures, and high-performance RESTful APIs. Currently building and scaling backend microservices at **Cognizant**, delivering mission-critical features across insurance and benefits platforms.
+I am a **Software Developer** specializing in distributed backend systems, event-driven architectures, and high-performance RESTful APIs. Currently building and scaling backend microservices at **Cognizant**, delivering mission-critical features across insurance and benefits platforms. Explore my work at [vnrajasekhar.dev](https://vnrajasekhar.dev/).
 
 ---
 
 ### 🛠️ What I Work With
-- **Languages:** Java, TypeScript, JavaScript, Python, SQL
-- **Backend & Architecture:** NestJS, Spring Boot, Node.js, Express.js, RESTful APIs, Microservices, Event-Driven Architecture
-- **Databases & Caching:** PostgreSQL, MySQL, MongoDB, Redis (Cache-Aside, TTLs)
-- **Distributed Systems & Messaging:** Apache Kafka, Asynchronous Event Processing
-- **DevOps, Cloud & Tooling:** Docker, Git/GitHub, Vercel, Postman, New Relic, Winston
-- **Testing:** JUnit, API Integration Testing
+- **Languages:** TypeScript, Java, Python, SQL, JavaScript
+- **Backend & APIs:** NestJS, Node.js, Spring Boot, JPA, FastAPI, RESTful APIs, WebSockets
+- **Frontend:** React, React Native (Expo)
+- **Databases & Caching:** PostgreSQL, MongoDB, Redis (Cache-Aside, TTLs)
+- **Messaging & Async:** Apache Kafka, BullMQ, Socket.IO, Event-Driven Architecture
+- **Cloud, DevOps & Observability:** Docker, Google Cloud (Cloud Run, Cloud SQL), New Relic, Maven, Git/GitHub
+- **Testing:** Jest, Pytest, JUnit, Mockito
 
 ---
 
